@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuya Vince Karinderya - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo-container">
+            <div class="logo-image">
+                <img src="vince.jpg" alt="Kuya Vince Logo">
+            </div>
+            <div class="logo-text">
+                <span>KUYA VINCE KARINDERYA</span>
+            </div>
+        </div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+            <i class="fas fa-search"></i>
+        </div>
+        <div class="nav-buttons">
+            <button class="btn">Add item</button>
+            <button class="btn">Stocks</button>
+            <button class="btn">Costing</button>
+        </div>
+    </nav>
+
+    <div class="sidebar">
+        <ul>
+            <li class="menu-item " data-target="home"><i class="fas fa-home"></i> Home</li>
+            <li class="menu-item active " data-target="menu-products"><i class="fas fa-bars"></i> Menu & Products</li>
+            <li class="menu-item" data-target="sales-reports"><i class="fas fa-chart-line"></i> Sales & Reports</li>
+            <li class="menu-item" data-target="customer-feedback"><i class="fas fa-comment"></i> Customer Feedback</li>
+            <li class="menu-item" data-target="user-management"><i class="fas fa-users-cog"></i> User Management</li>
+            <li class="menu-item" data-target="invoices"><i class="fas fa-file-invoice"></i> Invoices</li>
+            <li class="menu-item" data-target="settings"><i class="fas fa-cog"></i> Settings</li>
+            
+            
+        </ul>
+
+
+        </div>
+
+        <button class="logout-btn"><i class="fas fa-power-off"></i> Logout</button>
+    </div>
+
+    <div class="main-content">
+        <div class="category-buttons">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="chicken">Chicken</button>
+            <button class="category-btn" data-category="beef">Beef</button>
+            <button class="category-btn" data-category="fish">Fish</button>
+            <button class="category-btn" data-category="vegetables">Vegetables</button>
+            <button class="category-btn" data-category="value-meal">Value Meal</button>
+            <button class="category-btn" data-category="combo-meal">Combo Meal</button>
+            <button class="category-btn" data-category="silog-meal">Silog Meal</button>
+            <button class="category-btn" data-category="More">More</button>
+        </div>
+
+        <div class="food-cards">
+           
+            <div class="food-card" data-category="chicken">
+                <img src="adobo.jpg" alt="Adobo">
+                <h3>Adobo</h3>
+                <p>Stocks: 20</p>
+                <p>Cost: PHP 35</p>
+            </div>
+
+            
+            <div class="food-card" data-category="More">
+                <img src="siomai.jpg" alt="Siomai">
+                <h3>Siomai</h3>
+                <p>Stocks: 80</p>
+                <p>Cost: PHP 20</p>
+            </div>
+
+            
+            <div class="food-card" data-category="chicken">
+                <img src="adobo atay.jpg" alt="Adobo Atay">
+                <h3>Adobo Atay</h3>
+                <p>Stocks: 25</p>
+                <p>Cost: PHP 33</p>
+            </div>
+
+            
+            <div class="food-card" data-category="chicken">
+                <img src="Fried-Chicken-Pieces-1.jpg" alt="Fried Chicken">
+                <h3>Fried Chicken</h3>
+                <p>Stocks: 62</p>
+                <p>Cost: PHP 40</p>
+            </div>
+
+            
+            <div class="food-card" data-category="fish">
+                <img src="isda.jpg" alt="Prito Isda">
+                <h3>Prito Isda</h3>
+                <p>Stocks: 42</p>
+                <p>Cost: PHP 35</p>
+            </div>
+
+            
+            <div class="food-card" data-category="More">
+                <img src="bihon.jpg" alt="Bihon">
+                <h3>Bihon</h3>
+                <p>Stocks: 31</p>
+                <p>Cost: PHP 15</p>
+            </div>
+
+            
+            <div class="food-card" data-category="beef">
+                <img src="mechado.jpg" alt="Mechado">
+                <h3>Mechado</h3>
+                <p>Stocks: 31</p>
+                <p>Cost: PHP 35</p>
+            </div>
+
+            
+            <div class="food-card" data-category="beef">
+                <img src="ms.jpg" alt="Menudo">
+                <h3>Menudo</h3>
+                <p>Stocks: 31</p>
+                <p>Cost: PHP 15</p>
+            </div>
+
+            
+            <div class="food-card" data-category="chicken">
+                <img src="grilled.jpg" alt="Grilled Chicken">
+                <h3>Grilled Chicken</h3>
+                <p>Stocks: 42</p>
+                <p>Cost: PHP 45</p>
+            </div>
+
+            
+            <div class="food-card" data-category="fish">
+                <img src="pinangat-na-isda.jpg" alt="Pinangat">
+                <h3>Pinangat</h3>
+                <p>Stocks: 25</p>
+                <p>Cost: PHP 35</p>
+            </div>
+
+          
+            <div class="food-card" data-category="fish">
+                <img src="Filipino-fish-steak.jpg" alt="Adobo Isda">
+                <h3>Adobo Isda</h3>
+                <p>Stocks: 25</p>
+                <p>Cost: PHP 35</p>
+            </div>
+
+           
+            <div class="food-card" data-category="beef">
+                <img src="kaldereta.jpg" alt="Kaldereta">
+                <h3>Kaldereta</h3>
+                <p>Stocks: 60</p>
+                <p>Cost: PHP 45</p>
+            </div>
+
+            
+            <div class="food-card" data-category="vegetables">
+                <img src="sayote.webp" alt="Sayote">
+                <h3>Sayote</h3>
+                <p>Stocks: 31</p>
+                <p>Cost: PHP 15</p>
+            </div>
+
+            
+            <div class="food-card" data-category="beef">
+                <img src="kari.jpg" alt="Kare-Kare">
+                <h3>Kare-Kare</h3>
+                <p>Stocks: 18</p>
+                <p>Cost: PHP 35</p>
+            </div>
+
+         
+            <div class="food-card" data-category="fish">
+                <img src="ihaw.jpg" alt="Inihaw na Isda">
+                <h3>Inihaw na Isda</h3>
+                <p>Stocks: 13</p>
+                <p>Cost: PHP 35</p>
+            </div>
+
+           
+            <div class="food-card" data-category="vegetables">
+                <img src="Ginataang-kalabasa.jpeg" alt="Ginataang Kalabasa">
+                <h3>Ginataang Kalabasa</h3>
+                <p>Stocks: 23</p>
+                <p>Cost: PHP 25</p>
+            </div>
+
+          
+            <div class="food-card" data-category="silog-meal">
+                <img src="spam silog.webp" alt="Spam-Silog">
+                <h3>Spam-Silog</h3>
+                <p>Stocks: 17</p>
+                <p>Cost: PHP 30</p>
+            </div>
+
+           
+            <div class="food-card" data-category="value-meal">
+                <img src="jotdog.jpg" alt="HotSilog + Rice">
+                <h3>HotSilog + Rice</h3>
+                <p>Stocks: 17</p>
+                <p>Cost: PHP 35</p>
+            </div>
+
+           
+            <div class="food-card" data-category="combo-meal">
+                <img src="combo.avif" alt="Combo Sarap Meal">
+                <h3>Combo Sarap Meal</h3>
+                <p>Stocks: 22</p>
+                <p>Cost: PHP 50</p>
+            </div>
+     
+            <div class="settings-cards" style="display: none;">
+        <div class="setting-card">
+            <i class="fas fa-address-book"></i>
+            <h3>Contacts</h3>
+            <p>Contact information goes here.</p>
+        </div>
+        <div class="setting-card">
+            <i class="fas fa-info-circle"></i>
+            <h3>About Kuya Vince Karinderya</h3>
+            <p>Information about Kuya Vince Karinderya goes here.</p>
+        </div>
+        <div class="setting-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Privacy Policy</h3>
+            <p>Privacy policy details go here.</p>
+        </div>
+        <div class="setting-card">
+            <i class="fas fa-file-alt"></i>
+            <h3>Terms and Conditions</h3>
+            <p>Terms and conditions details go here.</p>
+        </div>
+        <div class="setting-card">
+            <i class="fas fa-user-cog"></i>
+            <h3>User Account</h3>
+            <p>User account details go here.</p>
+        </div>
+    </div>
+</div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

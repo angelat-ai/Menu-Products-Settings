@@ -1,0 +1,278 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    display: flex;
+    min-height: 100vh;
+}
+
+.navbar {
+    background-color: #000;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-image img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.logo-text {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px 15px;
+    width: 400px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 5px;
+}
+
+.search-bar i {
+    color: #ccc;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.sidebar {
+    background-color: black;
+    color: white;
+    width: 250px;
+    padding: 80px 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: 999;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    padding: 30px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.3s ease;
+}
+
+.sidebar li:hover,
+.sidebar li.active {
+    background-color: #ff6b6b;
+    transform: scale(1.05);
+    font-size: 17px;
+    padding-left: 25    px;
+}
+
+.sidebar i {
+    color: #FF6B6B;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.sidebar li:hover i,
+.sidebar li.active i {
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+}
+
+
+.logout-btn {
+    background-color: #db3535;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 150px;
+    border-radius: 25px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    position: fixed;
+    bottom: 2%;
+    left: 2%;
+    z-index: 1000;
+    font-weight: bold;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+
+.logout-btn:hover,
+.logout-btn:active {
+    background-color: #FF4757;
+    transform: scale(1.05);
+    font-size: 0px;
+}
+
+.logout-btn:hover i {
+color: #000;
+font-size: 20px;
+
+}
+
+.main-content {
+    margin-left: 250px;
+    margin-top: 60px;
+    padding: 20px;
+    width: calc(100% - 250px);
+    background-color: white;
+    min-height: calc(100vh - 60px);
+}
+
+.category-buttons {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.category-btn {
+    background-color: #ddd;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.category-btn:hover,
+.category-btn.active {
+    transform: scale(1.1);
+    background-color: #ff6b6b;
+    color: white;
+}
+
+
+.food-cards {
+    display: grid;
+    height: 50%;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 2fr));
+    gap: 10px;
+}
+
+.food-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.food-card h3 {
+    margin: 10px 0 5px;
+    font-size: 16px;
+}
+
+.food-card p {
+    margin: 5px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.food-card {
+    display: none;
+}
+
+.settings-cards {
+    display: grid;
+
+    width: 500%;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.setting-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 30px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.setting-card i {
+    font-size: 50px;
+    color: #ff6b6b;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.setting-card h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.setting-card p {
+    color: #666;
+    line-height: 1.5;
+}
+
+
+.sidebar ul li.active {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+}
